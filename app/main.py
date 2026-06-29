@@ -3,8 +3,7 @@ from sqlalchemy.orm import Session
 from database import engine, Base, get_db
 import models
 
-# Nota: Como ya ejecutaste tu script SQL con Procedimientos e Índices, 
-# no es estrictamente necesario create_all, pero lo dejamos por si el profe lo corre limpio
+# Crea tablas en l base de datos
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(title="API Casetech - Control de Producción e Inventarios")
